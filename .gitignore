@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+yolov8n.pt
+yolov8m.pt
+sample/
